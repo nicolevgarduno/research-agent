@@ -1,13 +1,4 @@
 {
-  "http://arxiv.org/abs/2610.40543v1": "2026-10-30",
-  "http://arxiv.org/abs/2610.40616v1": "2026-10-30",
-  "http://arxiv.org/abs/2610.40627v1": "2026-10-30",
-  "http://arxiv.org/abs/2610.40588v1": "2026-10-30",
-  "http://arxiv.org/abs/2610.40654v1": "2026-10-30",
-  "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/": "2026-10-31",
-  "http://arxiv.org/abs/2610.40655v1": "2026-10-31",
-  "http://arxiv.org/abs/2610.40613v1": "2026-10-31",
-  "http://arxiv.org/abs/2610.40589v1": "2026-10-31",
   "http://arxiv.org/abs/2610.40579v1": "2026-11-01",
   "http://arxiv.org/abs/2610.40636v1": "2026-11-01",
   "http://arxiv.org/abs/2610.40632v1": "2026-11-01",
@@ -111,5 +102,9 @@
   "http://arxiv.org/abs/2611.34866v1": "2026-11-28",
   "http://arxiv.org/abs/2611.34935v1": "2026-11-29",
   "http://arxiv.org/abs/2611.34863v1": "2026-11-29",
-  "http://arxiv.org/abs/2611.34877v1": "2026-11-29"
+  "http://arxiv.org/abs/2611.34877v1": "2026-11-29",
+  "http://arxiv.org/abs/2611.39855v1": "2026-12-01",
+  "http://arxiv.org/abs/2611.39847v1": "2026-12-01",
+  "http://arxiv.org/abs/2611.39777v1": "2026-12-01",
+  "http://arxiv.org/abs/2611.39810v1": "2026-12-01"
 }
