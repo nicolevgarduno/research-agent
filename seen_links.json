@@ -1,7 +1,4 @@
 {
-  "http://arxiv.org/abs/2610.40579v1": "2026-11-01",
-  "http://arxiv.org/abs/2610.40636v1": "2026-11-01",
-  "http://arxiv.org/abs/2610.40632v1": "2026-11-01",
   "http://arxiv.org/abs/2610.42026v1": "2026-11-02",
   "http://arxiv.org/abs/2610.41998v1": "2026-11-02",
   "http://arxiv.org/abs/2610.42047v1": "2026-11-02",
@@ -106,5 +103,8 @@
   "http://arxiv.org/abs/2611.39855v1": "2026-12-01",
   "http://arxiv.org/abs/2611.39847v1": "2026-12-01",
   "http://arxiv.org/abs/2611.39777v1": "2026-12-01",
-  "http://arxiv.org/abs/2611.39810v1": "2026-12-01"
+  "http://arxiv.org/abs/2611.39810v1": "2026-12-01",
+  "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/": "2026-12-02",
+  "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/": "2026-12-02",
+  "https://arstechnica.com/information-technology/2026/11/binance-says-hackers-who-stole-billions-in-crypto-spent-months-planning-heist/": "2026-12-02"
 }
