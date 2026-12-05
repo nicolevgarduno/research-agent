@@ -1,7 +1,4 @@
 {
-  "http://arxiv.org/abs/2611.05286v1": "2026-11-04",
-  "http://arxiv.org/abs/2611.05358v1": "2026-11-04",
-  "http://arxiv.org/abs/2611.05272v1": "2026-11-04",
   "http://arxiv.org/abs/2611.06890v1": "2026-11-05",
   "http://arxiv.org/abs/2611.06918v1": "2026-11-05",
   "http://arxiv.org/abs/2611.06914v1": "2026-11-05",
@@ -105,5 +102,8 @@
   "http://arxiv.org/abs/2612.06316v1": "2026-12-04",
   "http://arxiv.org/abs/2612.06308v1": "2026-12-04",
   "http://arxiv.org/abs/2612.06301v1": "2026-12-04",
-  "http://arxiv.org/abs/2612.06285v1": "2026-12-04"
+  "http://arxiv.org/abs/2612.06285v1": "2026-12-04",
+  "http://arxiv.org/abs/2612.06234v1": "2026-12-05",
+  "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/": "2026-12-05",
+  "http://arxiv.org/abs/2612.06198v1": "2026-12-05"
 }
