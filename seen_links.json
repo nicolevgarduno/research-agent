@@ -1,9 +1,4 @@
 {
-  "http://arxiv.org/abs/2611.09721v1": "2026-11-09",
-  "http://arxiv.org/abs/2611.09734v1": "2026-11-09",
-  "http://arxiv.org/abs/2611.09888v1": "2026-11-09",
-  "http://arxiv.org/abs/2611.09889v1": "2026-11-09",
-  "http://arxiv.org/abs/2611.09756v1": "2026-11-09",
   "http://arxiv.org/abs/2611.12807v1": "2026-11-10",
   "http://arxiv.org/abs/2611.12865v1": "2026-11-10",
   "http://arxiv.org/abs/2611.12760v1": "2026-11-10",
@@ -102,5 +97,10 @@
   "http://arxiv.org/abs/2612.11681v1": "2026-12-09",
   "http://arxiv.org/abs/2612.11588v1": "2026-12-09",
   "http://arxiv.org/abs/2612.11607v1": "2026-12-09",
-  "http://arxiv.org/abs/2612.11683v1": "2026-12-09"
+  "http://arxiv.org/abs/2612.11683v1": "2026-12-09",
+  "http://arxiv.org/abs/2612.15274v1": "2026-12-10",
+  "http://arxiv.org/abs/2612.15320v1": "2026-12-10",
+  "http://arxiv.org/abs/2612.15287v1": "2026-12-10",
+  "http://arxiv.org/abs/2612.15342v1": "2026-12-10",
+  "http://arxiv.org/abs/2612.15301v1": "2026-12-10"
 }
