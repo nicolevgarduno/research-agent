@@ -1,8 +1,4 @@
 {
-  "http://arxiv.org/abs/2611.14254v1": "2026-11-11",
-  "http://arxiv.org/abs/2611.14498v1": "2026-11-11",
-  "http://arxiv.org/abs/2611.14436v1": "2026-11-11",
-  "http://arxiv.org/abs/2611.14397v1": "2026-11-11",
   "http://arxiv.org/abs/2611.14317v1": "2026-11-12",
   "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/": "2026-11-12",
   "http://arxiv.org/abs/2611.14461v1": "2026-11-12",
@@ -102,5 +98,8 @@
   "http://arxiv.org/abs/2612.17230v1": "2026-12-11",
   "http://arxiv.org/abs/2612.17277v1": "2026-12-11",
   "http://arxiv.org/abs/2612.17223v1": "2026-12-11",
-  "http://arxiv.org/abs/2612.17306v1": "2026-12-11"
+  "http://arxiv.org/abs/2612.17306v1": "2026-12-11",
+  "http://arxiv.org/abs/2612.17333v1": "2026-12-12",
+  "http://arxiv.org/abs/2612.17271v1": "2026-12-12",
+  "http://arxiv.org/abs/2612.17319v1": "2026-12-12"
 }
