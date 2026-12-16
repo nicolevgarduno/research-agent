@@ -1,7 +1,4 @@
 {
-  "http://arxiv.org/abs/2611.17304v1": "2026-11-15",
-  "http://arxiv.org/abs/2611.17287v1": "2026-11-15",
-  "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/": "2026-11-15",
   "http://arxiv.org/abs/2611.18442v1": "2026-11-16",
   "http://arxiv.org/abs/2611.18563v1": "2026-11-16",
   "http://arxiv.org/abs/2611.18519v1": "2026-11-16",
@@ -103,5 +100,9 @@
   "http://arxiv.org/abs/2612.22953v1": "2026-12-15",
   "http://arxiv.org/abs/2612.22822v1": "2026-12-15",
   "http://arxiv.org/abs/2612.22840v1": "2026-12-15",
-  "http://arxiv.org/abs/2612.22921v1": "2026-12-15"
+  "http://arxiv.org/abs/2612.22921v1": "2026-12-15",
+  "http://arxiv.org/abs/2612.25141v1": "2026-12-16",
+  "http://arxiv.org/abs/2612.25063v1": "2026-12-16",
+  "http://arxiv.org/abs/2612.25038v1": "2026-12-16",
+  "http://arxiv.org/abs/2612.25131v1": "2026-12-16"
 }
