@@ -1,9 +1,4 @@
 {
-  "http://arxiv.org/abs/2611.21577v1": "2026-11-17",
-  "http://arxiv.org/abs/2611.21538v1": "2026-11-17",
-  "http://arxiv.org/abs/2611.21579v1": "2026-11-17",
-  "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/": "2026-11-17",
-  "http://arxiv.org/abs/2611.21548v1": "2026-11-17",
   "http://arxiv.org/abs/2611.23206v1": "2026-11-18",
   "http://arxiv.org/abs/2611.23202v1": "2026-11-18",
   "http://arxiv.org/abs/2611.23208v1": "2026-11-18",
@@ -107,5 +102,10 @@
   "http://arxiv.org/abs/2612.27214v1": "2026-12-17",
   "http://arxiv.org/abs/2612.27096v1": "2026-12-17",
   "http://arxiv.org/abs/2612.27189v1": "2026-12-17",
-  "http://arxiv.org/abs/2612.27167v1": "2026-12-17"
+  "http://arxiv.org/abs/2612.27167v1": "2026-12-17",
+  "http://arxiv.org/abs/2612.29325v1": "2026-12-18",
+  "http://arxiv.org/abs/2612.29300v1": "2026-12-18",
+  "http://arxiv.org/abs/2612.29367v1": "2026-12-18",
+  "http://arxiv.org/abs/2612.29372v1": "2026-12-18",
+  "http://arxiv.org/abs/2612.29395v1": "2026-12-18"
 }
